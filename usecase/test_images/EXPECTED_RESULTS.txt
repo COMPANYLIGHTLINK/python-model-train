@@ -1,0 +1,16 @@
+# filename<TAB>expected<TAB>type<TAB>note
+letter_A_printed.png	A	single	printed letter, slight tilt
+letter_R_printed.png	R	single	printed letter, slight tilt
+digit_5_printed.png	5	single	printed digit
+digit_8_printed.png	8	single	printed digit, moderate size
+letter_B_inverted.png	B	single	white on black (inverted)
+letter_S_blurry.png	S	single	blurry printed letter
+roll_number/01.png	K	single	roll number cell 1 of K49
+roll_number/02.png	4	single	roll number cell 2 of K49
+roll_number/03.png	9	single	roll number cell 3 of K49
+letter_Z_handwritten.png	Z	limitation	handwritten-style letter - may pass or fail, trained mainly on printed fonts
+digit_3_handwritten.png	3	limitation	cursive handwritten 3 - stress case, often misread (low trust)
+digit_7_crossed_hand.png	7	limitation	crossed handwritten 7 - shape never in printed training fonts, low confidence
+digit_8_oversized.png	8	limitation	oversized 8 filling the frame - scale stress case, confidence drops sharply
+letter_E_very_small.png	E	limitation	very small letter in a big canvas - scale stress case
+word_HELLO.png	-	limitation	whole word in ONE image - model reads 1 char only, crop per letter first
