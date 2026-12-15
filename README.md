@@ -5,6 +5,10 @@ Built step-by-step in Python, organized in three folders:
 - **Step 2** — `model/` train a CNN model (`model/train_model.py`) ✅
 - **Step 3** — `usecase/` use the model in Python (`usecase/predict.py`) + testing ✅
 
+> 📖 **Interview / review companion:** [`INTERVIEW_REFERENCE.md`](INTERVIEW_REFERENCE.md) —
+> which library is used for which task, PyTorch vs TensorFlow, the full Q&A bank,
+> use cases, limitations and the pipeline recap.
+
 ## What "36 classes" means
 
 | Classes | Count |
@@ -37,7 +41,8 @@ my_character_dataset/
 │   ├── test_model.py              <-   automated test runner (core + stress)
 │   ├── demo_images/               <-   demo uploads + roll_number/ cells
 │   └── test_images/               <-   testing pack (15 images + EXPECTED_RESULTS.txt)
-└── README.md
+├── README.md
+└── INTERVIEW_REFERENCE.md    <- libraries, PyTorch vs TF, Q&A bank, use cases
 ```
 
 **Total: 10,800 training images.** Every dataset image is **64×64 pixels,

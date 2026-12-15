@@ -33,14 +33,14 @@ from PIL import Image
 
 # This file lives in usecase/, the model definition lives in model/.
 # Add model/ to the import path so we can reuse it (single source of truth).
-PROJECT_ROOT = Path(__file__).parent.parent
+PROJECT_ROOT = Path(__file__).parent.parent #my_character_dataset
 sys.path.insert(0, str(PROJECT_ROOT / "model"))
 
 # Reuse the exact model definition / class order / image size from training,
 # so prediction can never drift out of sync with how the model was trained.
 from train_model import CLASSES, IMAGE_SIZE, CharacterCNN
 
-BASE_DIR = Path(__file__).parent
+BASE_DIR = Path(__file__).parent #my_character_dataset\usecase
 MODEL_PATH = PROJECT_ROOT / "model" / "character_model.pth"
 
 

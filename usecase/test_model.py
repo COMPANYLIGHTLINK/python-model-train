@@ -17,7 +17,7 @@ Exit code is 0 if every scored case passes, 1 otherwise.
 import sys
 from pathlib import Path
 
-BASE_DIR = Path(__file__).parent
+BASE_DIR = Path(__file__).parent #D:\python\my_character_dataset\usecase
 sys.path.insert(0, str(BASE_DIR))  # so `import predict` works from anywhere
 
 from predict import load_model, predict_image  # noqa: E402
