@@ -1,0 +1,11 @@
+near naibouring 
+clusterin 
+
+- feature extarction 👍
+- Detection now find the deteciton .. YOLO,  
+- VGG Model for detection 
+- Kaggle For dataset
+
+detection segamntaiton 
+
+

@@ -75,6 +75,7 @@ def predict_image(model, image_path, topk=1):
     """Predict one image. Returns (character, confidence_percent, [top guesses])."""
     with torch.no_grad():
         scores = model(preprocess(image_path))
+        print(f"Raw model output scores: {scores}")
         probabilities = torch.softmax(scores, dim=1)[0]
 
     top_probs, top_indices = torch.topk(probabilities, topk)
@@ -98,9 +99,9 @@ def collect_images(paths):
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Predict a character (A-Z, 0-9) from an image.")
+    parser = argparse.ArgumentParser(description="Predict a letters (A-Z, 0-9) from an image.")
     parser.add_argument("paths", nargs="+", help="image file(s) or folder(s)")
-    parser.add_argument("--topk", type=int, default=1, help="how many guesses to show (default 1)")
+    parser.add_argument("--topk", type=int, default=2, help="how many guesses to show (default 1)")
     args = parser.parse_args()
 
     if not MODEL_PATH.exists():
